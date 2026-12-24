@@ -1,6 +1,6 @@
 package org.denysr.learning.office_booking.controllers;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectMapper;
 import org.denysr.learning.office_booking.domain.booking.Booking;
 import org.denysr.learning.office_booking.domain.booking.BookingDateRange;
 import org.denysr.learning.office_booking.domain.booking.BookingId;

@@ -1,6 +1,6 @@
 package org.denysr.learning.office_booking.controllers;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectMapper;
 import org.denysr.learning.office_booking.domain.user.*;
 import org.denysr.learning.office_booking.domain.validation.EntityNotFoundException;
 import org.denysr.learning.office_booking.infrastructure.rest.UserRestDto;
